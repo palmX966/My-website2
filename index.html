@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050805" />
+  <meta name="description" content="PalmX — Penetration testing, AI development & testing, and software engineering for organizations that can't afford to get it wrong." />
+  <title>PalmX — Engineered Intelligence</title>
+
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@300;400;500&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot-logo"><img src="logo.png" alt="" /></div>
+    <div class="boot-bar"><div class="boot-bar-fill" id="bootFill"></div></div>
+    <div class="boot-text" id="bootText">INITIALIZING</div>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="aurora" id="aurora" aria-hidden="true"></div>
+
+  <canvas class="particle-canvas" id="particles" aria-hidden="true"></canvas>
+
+  <div class="scan-rail" aria-hidden="true">
+    <div class="scan-rail-line"></div>
+    <div class="scan-rail-bead" id="scanBead"></div>
+  </div>
+
+  <nav class="nav">
+    <a href="#top" class="logo" aria-label="PalmX home">
+      <span class="logo-mark"><img src="logo.png" alt="" /></span>
+      <span class="logo-word">Palm<em>X</em></span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#capabilities" data-hover>Capabilities</a></li>
+      <li><a href="#showcase" data-hover>Showcase</a></li>
+      <li><a href="#operations" data-hover>Operations</a></li>
+      <li><a href="#metrics" data-hover>Numbers</a></li>
+      <li><a href="#contact" data-hover>Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav-cta magnetic" data-hover>
+      <span>Get in touch</span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="grid-bg" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-meta">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>SYSTEMS ONLINE — JEDDAH / GLOBAL</span>
+          <span class="meta-sep">/</span>
+          <span>v2026.05</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line"><span>Engineered</span></span>
+          <span class="line"><span><em>intelligence</em>.</span></span>
+          <span class="line"><span>Built secure.</span></span>
+        </h1>
+
+        <p class="hero-sub">
+          PalmX is a penetration testing, AI, and software engineering firm — building and breaking the systems that organizations can't afford to get wrong.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary magnetic" data-hover>
+            <span>Start a project</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L8 3M13 8L8 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#capabilities" class="btn btn-ghost magnetic" data-hover>View capabilities</a>
+        </div>
+      </div>
+
+      <div class="hero-logo" aria-hidden="true">
+        <svg class="hero-halo" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="haloFade" cx="50%" cy="50%" r="50%">
+              <stop offset="55%" stop-color="#2ee685" stop-opacity="0" />
+              <stop offset="80%" stop-color="#2ee685" stop-opacity="0.18" />
+              <stop offset="100%" stop-color="#2ee685" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="beamGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stop-color="#2ee685" stop-opacity="0" />
+              <stop offset="50%" stop-color="#2ee685" stop-opacity="1" />
+              <stop offset="100%" stop-color="#2ee685" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+
+          <circle cx="300" cy="300" r="280" fill="url(#haloFade)" />
+
+          <g class="halo-ticks">
+            <circle cx="300" cy="300" r="260" fill="none" stroke="#2ee685" stroke-width="0.6" stroke-opacity="0.25" stroke-dasharray="2 14" />
+            <circle cx="300" cy="300" r="220" fill="none" stroke="#2ee685" stroke-width="0.5" stroke-opacity="0.18" stroke-dasharray="1 6" />
+          </g>
+
+          <g class="halo-beams" transform="translate(300 300)">
+            <g class="beam-set">
+              <line x1="0" y1="0" x2="280" y2="0" stroke="url(#beamGrad)" stroke-width="1.5" transform="rotate(0)" />
+              <line x1="0" y1="0" x2="280" y2="0" stroke="url(#beamGrad)" stroke-width="1.5" transform="rotate(45)" />
+              <line x1="0" y1="0" x2="280" y2="0" stroke="url(#beamGrad)" stroke-width="1.5" transform="rotate(90)" />
+              <line x1="0" y1="0" x2="280" y2="0" stroke="url(#beamGrad)" stroke-width="1.5" transform="rotate(135)" />
+              <line x1="0" y1="0" x2="280" y2="0" stroke="url(#beamGrad)" stroke-width="1.5" transform="rotate(180)" />
+              <line x1="0" y1="0" x2="280" y2="0" stroke="url(#beamGrad)" stroke-width="1.5" transform="rotate(225)" />
+              <line x1="0" y1="0" x2="280" y2="0" stroke="url(#beamGrad)" stroke-width="1.5" transform="rotate(270)" />
+              <line x1="0" y1="0" x2="280" y2="0" stroke="url(#beamGrad)" stroke-width="1.5" transform="rotate(315)" />
+            </g>
+          </g>
+
+          <g class="halo-brackets" stroke="#2ee685" stroke-width="1.2" fill="none" stroke-opacity="0.5">
+            <path d="M40 60 L40 40 L60 40" />
+            <path d="M560 60 L560 40 L540 40" />
+            <path d="M40 540 L40 560 L60 560" />
+            <path d="M560 540 L560 560 L540 560" />
+          </g>
+
+          <g class="halo-shards">
+            <rect class="shard s1" x="295" y="40" width="10" height="10" fill="#2ee685" />
+            <rect class="shard s2" x="550" y="295" width="10" height="10" fill="#2ee685" opacity="0.7" />
+            <rect class="shard s3" x="295" y="550" width="10" height="10" fill="#2ee685" opacity="0.5" />
+            <rect class="shard s4" x="40" y="295" width="10" height="10" fill="#2ee685" opacity="0.8" />
+          </g>
+        </svg>
+
+        <div class="hero-logo-glow"></div>
+        <div class="orbit">
+          <div class="orbit-dot d1"></div>
+          <div class="orbit-dot d2"></div>
+          <div class="orbit-dot d3"></div>
+        </div>
+        <div class="hero-logo-inner">
+          <img src="logo.png" alt="" id="heroLogo" />
+        </div>
+      </div>
+
+      <!-- Threat Pulse — live ops widget -->
+      <div class="threat-pulse" id="threatPulse" aria-hidden="true">
+        <div class="tp-header">
+          <span class="tp-dot"></span>
+          <span class="tp-label">LIVE OPS</span>
+          <span class="tp-time" id="tpTime">--:--:--</span>
+        </div>
+        <div class="tp-stream">
+          <div class="tp-line tp-line-1">
+            <span class="tp-key" id="tpKey">THREAT FEED</span>
+            <span class="tp-val" id="tpVal">SCANNING</span>
+          </div>
+          <div class="tp-line tp-line-2">
+            <span class="tp-status" id="tpStatus">— monitoring 0 endpoints</span>
+          </div>
+        </div>
+        <div class="tp-bars" id="tpBars">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-strip">
+      <div class="strip-item">
+        <div class="strip-num"><em>3</em></div>
+        <div class="strip-label">Core disciplines</div>
+      </div>
+      <div class="strip-item">
+        <div class="strip-num">~<em>12</em>ms</div>
+        <div class="strip-label">Inference latency</div>
+      </div>
+      <div class="strip-item">
+        <div class="strip-num"><em>160</em>+</div>
+        <div class="strip-label">Shipped engagements</div>
+      </div>
+      <div class="strip-item">
+        <div class="strip-num"><em>24</em>/7</div>
+        <div class="strip-label">Engagement support</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">ZERO-TRUST</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">RAG PIPELINES</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">OWASP TOP 10</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">RED TEAM</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">MLOPS</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">CLOUD-NATIVE</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">LLM SAFETY</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">SECURE SDLC</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">JAILBREAK AUDITS</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">KUBERNETES</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">ZERO-TRUST</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">RAG PIPELINES</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">OWASP TOP 10</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">RED TEAM</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">MLOPS</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">CLOUD-NATIVE</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">LLM SAFETY</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">SECURE SDLC</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">JAILBREAK AUDITS</span><span class="marquee-dot">●</span>
+      <span class="marquee-item">KUBERNETES</span><span class="marquee-dot">●</span>
+    </div>
+  </div>
+
+  <section class="section" id="capabilities">
+    <div class="section-header reveal">
+      <div>
+        <div class="eyebrow">Capabilities — 001</div>
+        <h2 class="section-title">Three disciplines.<br /><em>One stack.</em></h2>
+      </div>
+      <p class="section-meta">
+        We don't sell services in silos. Penetration testing, AI, and engineering are designed as one operating system — because the systems we build for clients have to be.
+      </p>
+    </div>
+
+    <div class="pillars reveal">
+
+      <article class="pillar tilt-card" data-pillar>
+        <div class="pillar-inner">
+          <header>
+            <div class="pillar-num">— 01</div>
+            <div class="pillar-icon">
+              <svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+                <path d="M28 6L48 14V28C48 39 39 48 28 50C17 48 8 39 8 28V14L28 6Z" stroke="currentColor" stroke-width="1.2" />
+                <path d="M20 24L24 20M24 24L20 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M32 24L36 20M36 24L32 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M20 34C22 36 25 37 28 37C31 37 34 36 36 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="pillar-title"><em>Penetration</em><br />testing</h3>
+            <p class="pillar-desc">
+              We attack your stack the way real adversaries do — methodical, patient, evidence-driven. Then hand you the playbook to close every gap we found.
+            </p>
+          </header>
+          <ul class="pillar-list">
+            <li>External &amp; internal network</li>
+            <li>Web &amp; mobile application</li>
+            <li>Cloud, API, &amp; infrastructure</li>
+            <li>Red team &amp; social engineering</li>
+            <li>Wireless &amp; physical assessments</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="pillar tilt-card" data-pillar>
+        <div class="pillar-inner">
+          <header>
+            <div class="pillar-num">— 02</div>
+            <div class="pillar-icon">
+              <svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+                <circle cx="28" cy="28" r="6" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="28" cy="10" r="3" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="28" cy="46" r="3" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="10" cy="28" r="3" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="46" cy="28" r="3" stroke="currentColor" stroke-width="1.2" />
+                <path d="M28 13V22M28 34V43M13 28H22M34 28H43" stroke="currentColor" stroke-width="1.2" />
+              </svg>
+            </div>
+            <h3 class="pillar-title">AI development<br />&amp; <em>testing</em></h3>
+            <p class="pillar-desc">
+              We build AI that ships into production — and we red-team the ones you've already shipped. Capability and safety, on the same team.
+            </p>
+          </header>
+          <ul class="pillar-list">
+            <li>LLM agents &amp; RAG pipelines</li>
+            <li>Custom model fine-tuning</li>
+            <li>AI red-teaming &amp; jailbreak audits</li>
+            <li>Eval harnesses &amp; benchmarks</li>
+            <li>Private deployment &amp; MLOps</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="pillar tilt-card" data-pillar>
+        <div class="pillar-inner">
+          <header>
+            <div class="pillar-num">— 03</div>
+            <div class="pillar-icon">
+              <svg viewBox="0 0 56 56" fill="none" aria-hidden="true">
+                <path d="M20 18L8 28L20 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M36 18L48 28L36 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M32 14L24 42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="pillar-title"><em>Software</em><br />engineering</h3>
+            <p class="pillar-desc">
+              Full-stack product engineering — architecture to launch. Web, mobile, and backend systems built secure-by-default and engineered to last.
+            </p>
+          </header>
+          <ul class="pillar-list">
+            <li>Web &amp; mobile applications</li>
+            <li>API &amp; platform engineering</li>
+            <li>Cloud-native infrastructure</li>
+            <li>Secure SDLC integration</li>
+            <li>DevOps &amp; site reliability</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section showcase-section" id="showcase">
+    <div class="section-header reveal">
+      <div>
+        <div class="eyebrow">Showcase — 002</div>
+        <h2 class="section-title">Watch the <em>discipline</em><br />switch.</h2>
+      </div>
+      <p class="section-meta">
+        An interactive look at how each capability changes the shape of what we build. Tap a discipline — or let it cycle.
+      </p>
+    </div>
+
+    <div class="showcase reveal" data-active="0">
+      <div class="showcase-tabs" role="tablist" aria-label="Capabilities">
+        <button class="showcase-tab active" role="tab" data-index="0" aria-selected="true">
+          <span class="tab-num">01</span>
+          <span class="tab-label">Penetration testing</span>
+        </button>
+        <button class="showcase-tab" role="tab" data-index="1" aria-selected="false">
+          <span class="tab-num">02</span>
+          <span class="tab-label">AI development &amp; testing</span>
+        </button>
+        <button class="showcase-tab" role="tab" data-index="2" aria-selected="false">
+          <span class="tab-num">03</span>
+          <span class="tab-label">Software engineering</span>
+        </button>
+        <div class="tab-indicator" id="tabIndicator" aria-hidden="true"></div>
+      </div>
+
+      <div class="showcase-stage">
+        <div class="stage-visual">
+
+          <svg class="visual visual-pen active" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <radialGradient id="penGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#2ee685" stop-opacity="0.25" />
+                <stop offset="100%" stop-color="#2ee685" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="penShield" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2ee685" stop-opacity="0.8" />
+                <stop offset="100%" stop-color="#2ee685" stop-opacity="0.3" />
+              </linearGradient>
+            </defs>
+            <circle cx="200" cy="200" r="180" fill="url(#penGlow)" />
+            <g class="pen-ring" opacity="0.35">
+              <polygon points="200,40 320,110 320,250 200,320 80,250 80,110" fill="none" stroke="#2ee685" stroke-width="1" stroke-dasharray="6 6" />
+            </g>
+            <g class="pen-shield">
+              <path d="M200 80 L300 120 V210 C300 265 255 305 200 320 C145 305 100 265 100 210 V120 Z" fill="rgba(46, 230, 133, 0.05)" stroke="url(#penShield)" stroke-width="1.5" />
+              <path d="M200 130 L260 155 V215 C260 245 230 270 200 280 C170 270 140 245 140 215 V155 Z" fill="none" stroke="#2ee685" stroke-width="0.8" stroke-opacity="0.5" />
+            </g>
+            <g class="pen-vectors">
+              <line x1="40" y1="200" x2="100" y2="200" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="4 4" class="vector v1" />
+              <line x1="360" y1="200" x2="300" y2="200" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="4 4" class="vector v2" />
+              <line x1="200" y1="40" x2="200" y2="80" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="4 4" class="vector v3" />
+              <line x1="80" y1="60" x2="120" y2="120" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="4 4" class="vector v4" />
+              <line x1="320" y1="60" x2="280" y2="120" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="4 4" class="vector v5" />
+            </g>
+            <g class="pen-impacts">
+              <circle cx="100" cy="200" r="4" fill="#ff6b6b" class="impact i1" />
+              <circle cx="300" cy="200" r="4" fill="#ff6b6b" class="impact i2" />
+              <circle cx="200" cy="80" r="4" fill="#ff6b6b" class="impact i3" />
+            </g>
+            <g class="pen-lock">
+              <rect x="180" y="195" width="40" height="40" rx="4" fill="none" stroke="#2ee685" stroke-width="1.5" />
+              <path d="M188 195 V180 C188 170 195 165 200 165 C205 165 212 170 212 180 V195" fill="none" stroke="#2ee685" stroke-width="1.5" />
+              <circle cx="200" cy="215" r="3" fill="#2ee685" />
+            </g>
+          </svg>
+
+          <svg class="visual visual-ai" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <radialGradient id="aiGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#2ee685" stop-opacity="0.25" />
+                <stop offset="100%" stop-color="#2ee685" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="180" fill="url(#aiGlow)" />
+            <g class="ai-edges" stroke="#2ee685" stroke-width="0.6" opacity="0.4">
+              <line x1="80" y1="100" x2="180" y2="120" /><line x1="80" y1="100" x2="180" y2="200" /><line x1="80" y1="100" x2="180" y2="280" />
+              <line x1="80" y1="200" x2="180" y2="120" /><line x1="80" y1="200" x2="180" y2="200" /><line x1="80" y1="200" x2="180" y2="280" />
+              <line x1="80" y1="300" x2="180" y2="120" /><line x1="80" y1="300" x2="180" y2="200" /><line x1="80" y1="300" x2="180" y2="280" />
+              <line x1="180" y1="120" x2="320" y2="160" /><line x1="180" y1="120" x2="320" y2="240" />
+              <line x1="180" y1="200" x2="320" y2="160" /><line x1="180" y1="200" x2="320" y2="240" />
+              <line x1="180" y1="280" x2="320" y2="160" /><line x1="180" y1="280" x2="320" y2="240" />
+            </g>
+            <g class="ai-pulse">
+              <line x1="80" y1="200" x2="180" y2="200" stroke="#2ee685" stroke-width="1.5" class="pulse-edge p1" />
+              <line x1="180" y1="200" x2="320" y2="160" stroke="#2ee685" stroke-width="1.5" class="pulse-edge p2" />
+              <line x1="180" y1="200" x2="320" y2="240" stroke="#2ee685" stroke-width="1.5" class="pulse-edge p3" />
+            </g>
+            <g class="ai-nodes">
+              <circle cx="80" cy="100" r="8" fill="#0a100c" stroke="#2ee685" stroke-width="1.5" class="node" />
+              <circle cx="80" cy="200" r="10" fill="#2ee685" class="node node-active" />
+              <circle cx="80" cy="300" r="8" fill="#0a100c" stroke="#2ee685" stroke-width="1.5" class="node" />
+              <circle cx="180" cy="120" r="8" fill="#0a100c" stroke="#2ee685" stroke-width="1.5" class="node" />
+              <circle cx="180" cy="200" r="10" fill="#2ee685" class="node node-active" />
+              <circle cx="180" cy="280" r="8" fill="#0a100c" stroke="#2ee685" stroke-width="1.5" class="node" />
+              <circle cx="320" cy="160" r="10" fill="#2ee685" class="node node-active" />
+              <circle cx="320" cy="240" r="10" fill="#2ee685" class="node node-active" />
+            </g>
+          </svg>
+
+          <svg class="visual visual-sw" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <radialGradient id="swGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#2ee685" stop-opacity="0.25" />
+                <stop offset="100%" stop-color="#2ee685" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="180" fill="url(#swGlow)" />
+            <g class="sw-brackets">
+              <path d="M120 100 L80 100 L80 300 L120 300" fill="none" stroke="#2ee685" stroke-width="2" stroke-linecap="round" />
+              <path d="M280 100 L320 100 L320 300 L280 300" fill="none" stroke="#2ee685" stroke-width="2" stroke-linecap="round" />
+            </g>
+            <g class="sw-modules">
+              <rect x="135" y="120" width="60" height="40" rx="4" fill="rgba(46, 230, 133, 0.1)" stroke="#2ee685" stroke-width="1" class="module m1" />
+              <rect x="205" y="120" width="60" height="40" rx="4" fill="rgba(46, 230, 133, 0.15)" stroke="#2ee685" stroke-width="1" class="module m2" />
+              <rect x="135" y="180" width="130" height="40" rx="4" fill="rgba(46, 230, 133, 0.1)" stroke="#2ee685" stroke-width="1" class="module m3" />
+              <rect x="135" y="240" width="60" height="40" rx="4" fill="rgba(46, 230, 133, 0.15)" stroke="#2ee685" stroke-width="1" class="module m4" />
+              <rect x="205" y="240" width="60" height="40" rx="4" fill="rgba(46, 230, 133, 0.1)" stroke="#2ee685" stroke-width="1" class="module m5" />
+            </g>
+            <g class="sw-lines" stroke="#2ee685" stroke-width="1" opacity="0.6" stroke-linecap="round">
+              <line x1="145" y1="135" x2="180" y2="135" /><line x1="145" y1="145" x2="170" y2="145" />
+              <line x1="215" y1="135" x2="250" y2="135" /><line x1="215" y1="145" x2="240" y2="145" />
+              <line x1="145" y1="195" x2="255" y2="195" /><line x1="145" y1="205" x2="220" y2="205" />
+              <line x1="145" y1="255" x2="180" y2="255" /><line x1="145" y1="265" x2="170" y2="265" />
+              <line x1="215" y1="255" x2="250" y2="255" /><line x1="215" y1="265" x2="240" y2="265" />
+            </g>
+            <circle cx="0" cy="0" r="3" fill="#d4ff5a" class="sw-cursor" />
+          </svg>
+
+        </div>
+
+        <div class="stage-info">
+          <div class="info-header">
+            <div class="info-num" id="infoNum">01</div>
+            <div class="info-tagline" id="infoTagline">Offensive security</div>
+          </div>
+          <h3 class="info-title" id="infoTitle">Find the gaps. <em>Close them.</em></h3>
+          <p class="info-body" id="infoBody">
+            Methodical, evidence-driven testing across the surfaces that matter — networks, applications, cloud, and people. We don't ship reports; we ship reproducible findings your engineers can fix the same day.
+          </p>
+
+          <div class="info-stats">
+            <div class="info-stat">
+              <div class="info-stat-val" id="stat1">~4 days</div>
+              <div class="info-stat-label" id="statL1">Avg engagement</div>
+            </div>
+            <div class="info-stat">
+              <div class="info-stat-val" id="stat2">100%</div>
+              <div class="info-stat-label" id="statL2">Retest included</div>
+            </div>
+            <div class="info-stat">
+              <div class="info-stat-val" id="stat3">11 avg</div>
+              <div class="info-stat-label" id="statL3">Findings per engagement</div>
+            </div>
+          </div>
+
+          <div class="info-cycle">
+            <div class="cycle-bar"><div class="cycle-fill" id="cycleFill"></div></div>
+            <span class="cycle-text">Auto-cycling — tap a tab to take control</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section terminal-section" id="operations">
+    <div class="terminal-wrap">
+      <div class="terminal reveal">
+        <div class="terminal-bar">
+          <span class="term-dot"></span>
+          <span class="term-dot"></span>
+          <span class="term-dot"></span>
+          <span class="term-name">palmx@operator ~ /engagement-042</span>
+        </div>
+        <div class="terminal-body" id="terminalBody"></div>
+      </div>
+
+      <div class="terminal-content reveal">
+        <div class="eyebrow">Operations — 003</div>
+        <h3 class="terminal-heading">The way we <em>actually</em> work.</h3>
+        <p class="terminal-lead">
+          Every engagement — pentest, AI build, or product engineering — is operator-led: scoped against your real threat model, executed under signed rules of engagement, and delivered as a debrief.
+        </p>
+        <ul class="feature-list">
+          <li>
+            <div class="feature-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2L14 5V8C14 12 11 14 8 15C5 14 2 12 2 8V5L8 2Z" stroke="currentColor" stroke-width="1.3"/></svg></div>
+            <div class="feature-text">
+              <strong>Operator-led, never templated</strong>
+              <span>Senior engineers on every engagement — no junior labor disguised as methodology.</span>
+            </div>
+          </li>
+          <li>
+            <div class="feature-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5 8L7 10L11 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="feature-text">
+              <strong>Evidence-first delivery</strong>
+              <span>Reproducible proofs, working code, mapped to your stack — verifiable the same day.</span>
+            </div>
+          </li>
+          <li>
+            <div class="feature-icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 4H13M3 8H13M3 12H9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></div>
+            <div class="feature-text">
+              <strong>Follow-through included</strong>
+              <span>Retest, post-launch support, model retraining — built into the engagement, not the renewal.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="metrics">
+    <div class="section-header reveal">
+      <div>
+        <div class="eyebrow">Numbers — 004</div>
+        <h2 class="section-title">Measured.<br /><em>Not estimated.</em></h2>
+      </div>
+      <p class="section-meta">
+        What we build is held to the same operational discipline we ask our clients to hold themselves to.
+      </p>
+    </div>
+
+    <div class="metrics reveal">
+      <div class="metric">
+        <div class="metric-val" data-count="2400">0</div>
+        <div class="metric-label">Vulnerabilities surfaced</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val" data-count="48">0</div>
+        <div class="metric-label">Models in production</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val" data-count="160">0</div>
+        <div class="metric-label">Shipped projects</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val" data-count="99">0</div>
+        <div class="metric-label">% retention rate</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" id="contact">
+    <div class="cta-bg-logo" aria-hidden="true"><img src="logo.png" alt="" /></div>
+    <h2 class="cta-title reveal">
+      Tell us what's<br />
+      <em>at stake</em>.
+    </h2>
+    <p class="cta-sub reveal">
+      Whether you need to break a system before someone else does, ship an AI you can trust in production, or build a product that won't embarrass you in a year — start with a conversation.
+    </p>
+    <div class="cta-actions reveal">
+      <a href="tel:+966571682789" id="bookCallBtn" class="btn btn-primary magnetic" data-hover>
+        <span>Book a discovery call</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M5 3h2l1 3-1.6 1a8 8 0 0 0 4.6 4.6l1-1.6 3 1v2a1 1 0 0 1-1.1 1A11 11 0 0 1 4 4.1 1 1 0 0 1 5 3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+        </svg>
+      </a>
+      <a href="mailto:pxt@palmxthechnology.sa?subject=Discovery%20call%20%E2%80%94%20PalmX" id="emailBtn" class="btn btn-ghost magnetic" data-hover>pxt@palmxthechnology.sa</a>
+    </div>
+  </section>
+
+  <!-- Discovery-call popup -->
+  <div class="modal" id="callModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="callModalTitle">
+      <button class="modal-close" id="callModalClose" type="button" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="modal-eyebrow">Discovery call</div>
+      <h3 class="modal-title" id="callModalTitle">Let's talk.</h3>
+      <p class="modal-sub">Call us directly — we'll scope your engagement on the spot.</p>
+      <a class="modal-phone" id="callPhone" href="tel:+966571682789">057 168 2789</a>
+      <div class="modal-actions">
+        <a href="tel:+966571682789" class="btn btn-primary" id="callNow">
+          <span>Call now</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M5 3h2l1 3-1.6 1a8 8 0 0 0 4.6 4.6l1-1.6 3 1v2a1 1 0 0 1-1.1 1A11 11 0 0 1 4 4.1 1 1 0 0 1 5 3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <button class="btn btn-ghost" id="copyPhone" type="button">Copy number</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo footer-logo">
+          <span class="logo-mark logo-mark-shimmer"><img src="logo.png" alt="" /></span>
+          <span class="logo-word">Palm<em>X</em></span>
+        </a>
+        <p>Penetration testing, AI development &amp; testing, and software engineering — for organizations that operate where precision matters.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Capabilities</h4>
+        <ul>
+          <li><a href="#capabilities" data-hover>Penetration testing</a></li>
+          <li><a href="#capabilities" data-hover>AI development</a></li>
+          <li><a href="#capabilities" data-hover>AI testing</a></li>
+          <li><a href="#capabilities" data-hover>Software engineering</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:pxt@palmxthechnology.sa" data-hover>pxt@palmxthechnology.sa</a></li>
+          <li><a href="#" data-hover>Jeddah, KSA</a></li>
+          <li><a href="https://www.linkedin.com/company/palmx" target="_blank" rel="noopener" data-hover>LinkedIn</a></li>
+          <li><a href="https://twitter.com/palmx_sa" target="_blank" rel="noopener" data-hover>X / @palmx_sa</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PalmX Technologies</span>
+      <span>Engineered in Jeddah / Operated globally</span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
